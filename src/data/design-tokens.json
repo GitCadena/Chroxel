@@ -1,0 +1,37 @@
+{
+    "colors": {
+        "white": "#FFFFFF",
+        "black": "#000000",
+        "charcoal": "#0F1115",
+        "slate": "#1C1E26",
+        "surface-light": "#F8F9FA",
+        "accent": "#0057FF",
+        "accent-hover": "#0046CC",
+        "text-primary": "#0F1115",
+        "text-muted": "#5F6D7E"
+    },
+    "spacing": {
+        "1": "4px",
+        "2": "8px",
+        "3": "12px",
+        "4": "16px",
+        "6": "24px",
+        "8": "32px",
+        "10": "40px",
+        "12": "48px",
+        "16": "64px",
+        "20": "80px"
+    },
+    "fonts": {
+        "sans": [
+            "Inter var",
+            "Space Grotesk",
+            "system-ui",
+            "-apple-system",
+            "Segoe UI",
+            "Roboto",
+            "Arial",
+            "sans-serif"
+        ]
+    }
+}

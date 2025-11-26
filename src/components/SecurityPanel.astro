@@ -1,0 +1,88 @@
+---
+import microcopy from '../data/microcopy.json';
+
+const { lang = 'en' } = Astro.props;
+const content = microcopy[lang].security;
+---
+
+<section id="security" class="py-32 bg-brand-surface dark:bg-brand-charcoal transition-colors duration-300 relative overflow-hidden">
+  <!-- Decorative Elements -->
+  <div class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-brand-accent/20 to-transparent"></div>
+
+  <div class="container mx-auto px-4 md:px-6 relative z-10">
+    <div class="mb-20 text-center max-w-3xl mx-auto">
+      <h2 class="text-4xl font-bold tracking-tight text-brand-text dark:text-white md:text-5xl mb-6">
+        {content.title}
+      </h2>
+      <p class="text-xl text-brand-muted dark:text-gray-400 leading-relaxed">
+        {content.subtitle}
+      </p>
+    </div>
+
+    <div class="grid gap-8 lg:grid-cols-2">
+      <!-- RBAC Demo -->
+      <div class="group rounded-2xl bg-white p-8 shadow-soft transition-all hover:-translate-y-1 hover:shadow-xl dark:bg-brand-slate dark:shadow-none dark:border dark:border-white/5">
+        <div class="mb-6 flex items-center justify-between">
+          <h3 class="text-xl font-bold text-brand-text dark:text-white">{content.rbac.title}</h3>
+          <span class="rounded-full bg-green-500/10 px-3 py-1 text-xs font-bold text-green-600 dark:text-green-400">{content.rbac.active}</span>
+        </div>
+        
+        <div class="space-y-4">
+          {content.rbac.roles.map((role, i) => (
+            <div class="flex items-center justify-between rounded-xl border border-gray-100 p-4 transition-colors hover:border-brand-accent/30 hover:bg-brand-surface/50 dark:border-white/5 dark:hover:bg-white/5">
+              <div class="flex items-center gap-4">
+                <div class={`h-10 w-10 rounded-full flex items-center justify-center font-bold ${i === 0 ? 'bg-brand-accent/10 text-brand-accent' : 'bg-blue-500/10 text-blue-500'}`}>
+                  {i === 0 ? 'EL' : 'AU'}
+                </div>
+                <div>
+                  <p class="text-sm font-bold text-brand-text dark:text-white">{role.name}</p>
+                  <p class="text-xs text-brand-muted dark:text-gray-500">{role.access}</p>
+                </div>
+              </div>
+              <select class="rounded-lg border border-gray-200 bg-transparent px-3 py-1.5 text-xs font-medium text-brand-text focus:border-brand-accent focus:ring-1 focus:ring-brand-accent outline-none dark:border-white/10 dark:text-white dark:bg-brand-slate">
+                <option>{i === 0 ? 'Admin' : 'Viewer'}</option>
+                <option>{i === 0 ? 'Editor' : 'Admin'}</option>
+              </select>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <!-- API Key Lifecycle -->
+      <div class="group rounded-2xl bg-white p-8 shadow-soft transition-all hover:-translate-y-1 hover:shadow-xl dark:bg-brand-slate dark:shadow-none dark:border dark:border-white/5">
+        <div class="mb-6 flex items-center justify-between">
+          <h3 class="text-xl font-bold text-brand-text dark:text-white">{content.lifecycle.title}</h3>
+          <button class="text-xs font-bold text-brand-accent hover:text-brand-accent-hover hover:underline">{content.lifecycle.rotate}</button>
+        </div>
+
+        <div class="space-y-3">
+          <div class="flex items-center justify-between rounded-xl bg-gray-50 p-4 dark:bg-white/5">
+            <div class="flex items-center gap-3">
+              <div class="h-2 w-2 rounded-full bg-green-500"></div>
+              <code class="font-mono text-sm text-brand-text dark:text-white">sk_live_...9f2a</code>
+            </div>
+            <span class="text-xs font-medium text-brand-muted dark:text-gray-500">{content.lifecycle.created}</span>
+          </div>
+          
+          <div class="flex items-center justify-between rounded-xl bg-gray-50 p-4 dark:bg-white/5 opacity-60">
+            <div class="flex items-center gap-3">
+              <div class="h-2 w-2 rounded-full bg-red-500"></div>
+              <code class="font-mono text-sm text-brand-text dark:text-white">sk_live_...8b1c</code>
+            </div>
+            <span class="text-xs font-medium text-brand-muted dark:text-gray-500">{content.lifecycle.revoked}</span>
+          </div>
+        </div>
+        
+        <div class="mt-8 pt-6 border-t border-gray-100 dark:border-white/5">
+            <div class="flex justify-between items-center">
+                <span class="text-sm font-bold text-brand-text dark:text-white">{content.lifecycle.export}</span>
+                <div class="flex gap-3">
+                    <button class="px-4 py-2 text-xs font-bold border border-gray-200 rounded-lg hover:bg-gray-50 hover:border-gray-300 transition-all dark:border-white/10 dark:hover:bg-white/5 dark:text-white">CSV</button>
+                    <button class="px-4 py-2 text-xs font-bold border border-gray-200 rounded-lg hover:bg-gray-50 hover:border-gray-300 transition-all dark:border-white/10 dark:hover:bg-white/5 dark:text-white">PDF</button>
+                </div>
+            </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

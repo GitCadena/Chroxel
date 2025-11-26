@@ -1,0 +1,256 @@
+{
+    "en": {
+        "hero": {
+            "title": "Chroxel — Engineering Intelligent Software Solutions.",
+            "subtitle": "Premier Web Development, Automation & AI for the Modern Enterprise.",
+            "ctaPrimary": "Contact Us",
+            "ctaSecondary": "Explore Solutions"
+        },
+        "nav": {
+            "solutions": "Solutions",
+            "products": "Products",
+            "research": "Research",
+            "pricing": "Pricing",
+            "owners": "Founders",
+            "contact": "Contact"
+        },
+        "trust": {
+            "label": "Trusted by industry leaders"
+        },
+        "solutions": {
+            "title": "Solutions",
+            "subtitle": "Comprehensive tools for the modern stack. Scalable, secure, and ready for production.",
+            "items": [
+                {
+                    "title": "Web Development",
+                    "desc": "High-performance, scalable web applications built with modern frameworks."
+                },
+                {
+                    "title": "Automation",
+                    "desc": "Streamline operations with intelligent workflows and robotic process automation."
+                },
+                {
+                    "title": "Cybersecurity",
+                    "desc": "Enterprise-grade protection, penetration testing, and secure architecture."
+                },
+                {
+                    "title": "AI Research",
+                    "desc": "Cutting-edge machine learning models and AI integration for business logic."
+                },
+                {
+                    "title": "Partnerships",
+                    "desc": "Strategic technical partnerships to accelerate your digital transformation."
+                }
+            ],
+            "cta": "Learn more"
+        },
+        "security": {
+            "title": "Enterprise-Grade Security",
+            "subtitle": "Built-in compliance, RBAC, and audit trails. Designed for the most demanding environments.",
+            "rbac": {
+                "title": "Role-Based Access Control",
+                "active": "Active",
+                "roles": [
+                    {
+                        "name": "Engineering Lead",
+                        "access": "Full Access"
+                    },
+                    {
+                        "name": "Auditor",
+                        "access": "Read Only"
+                    }
+                ]
+            },
+            "lifecycle": {
+                "title": "API Key Lifecycle",
+                "rotate": "Rotate Keys",
+                "created": "Created 2d ago",
+                "revoked": "Revoked 2d ago",
+                "export": "Compliance Export"
+            }
+        },
+        "founders": {
+            "title": "Leadership",
+            "subtitle": "Driven by engineering excellence and research.",
+            "list": [
+                {
+                    "name": "Mateo Cadena",
+                    "role": "Founder — Cybersecurity & Automation",
+                    "desc": "Computer Engineer. Expert in securing digital infrastructures and automating complex workflows.",
+                    "linkedin": "#",
+                    "github": "#"
+                },
+                {
+                    "name": "Miguel Llanten",
+                    "role": "Founder — Web Dev & Software Quality",
+                    "desc": "Computer Engineer. Focused on robust software architecture and quality assurance standards.",
+                    "linkedin": "#",
+                    "github": "#"
+                },
+                {
+                    "name": "Johan Alvarez",
+                    "role": "Founder — Web Dev & Design",
+                    "desc": "Computer Engineer. Bridging the gap between technical implementation and user-centric design.",
+                    "linkedin": "#",
+                    "github": "#"
+                },
+                {
+                    "name": "Andres Martinez",
+                    "role": "Founder — Web Dev & AI",
+                    "desc": "Computer Engineer. Specialist in integrating Artificial Intelligence into modern web solutions.",
+                    "linkedin": "#",
+                    "github": "#"
+                }
+            ]
+        },
+        "footer": {
+            "tagline": "Secure automation & AI for modern engineering.",
+            "cols": {
+                "solutions": "Solutions",
+                "company": "Company",
+                "legal": "Legal"
+            },
+            "links": {
+                "webDev": "Web Development",
+                "automation": "Automation",
+                "cybersecurity": "Cybersecurity",
+                "aiResearch": "AI Research",
+                "owners": "Founders",
+                "careers": "Careers",
+                "blog": "Blog",
+                "contact": "Contact",
+                "privacy": "Privacy Policy",
+                "terms": "Terms of Service",
+                "compliance": "Compliance"
+            },
+            "copyright": "© 2025 Chroxel. All rights reserved."
+        }
+    },
+    "es": {
+        "hero": {
+            "title": "Chroxel — Ingeniería de Software Inteligente.",
+            "subtitle": "Desarrollo Web, Automatización e IA para la Empresa Moderna.",
+            "ctaPrimary": "Contactar",
+            "ctaSecondary": "Explorar Soluciones"
+        },
+        "nav": {
+            "solutions": "Soluciones",
+            "products": "Productos",
+            "research": "Investigación",
+            "pricing": "Precios",
+            "owners": "Fundadores",
+            "contact": "Contacto"
+        },
+        "trust": {
+            "label": "Confianza de líderes de la industria"
+        },
+        "solutions": {
+            "title": "Soluciones",
+            "subtitle": "Herramientas integrales para el stack moderno. Escalables, seguras y listas para producción.",
+            "items": [
+                {
+                    "title": "Desarrollo Web",
+                    "desc": "Aplicaciones web de alto rendimiento y escalables construidas con frameworks modernos."
+                },
+                {
+                    "title": "Automatización",
+                    "desc": "Optimización de operaciones con flujos de trabajo inteligentes y automatización de procesos."
+                },
+                {
+                    "title": "Ciberseguridad",
+                    "desc": "Protección de grado empresarial, pruebas de penetración y arquitectura segura."
+                },
+                {
+                    "title": "Investigación IA",
+                    "desc": "Modelos de aprendizaje automático de vanguardia e integración de IA para lógica de negocio."
+                },
+                {
+                    "title": "Alianzas",
+                    "desc": "Alianzas técnicas estratégicas para acelerar su transformación digital."
+                }
+            ],
+            "cta": "Ver más"
+        },
+        "security": {
+            "title": "Seguridad de Grado Empresarial",
+            "subtitle": "Cumplimiento integrado, RBAC y auditoría. Diseñado para los entornos más exigentes.",
+            "rbac": {
+                "title": "Control de Acceso Basado en Roles",
+                "active": "Activo",
+                "roles": [
+                    {
+                        "name": "Líder de Ingeniería",
+                        "access": "Acceso Total"
+                    },
+                    {
+                        "name": "Auditor",
+                        "access": "Solo Lectura"
+                    }
+                ]
+            },
+            "lifecycle": {
+                "title": "Ciclo de Vida de API Key",
+                "rotate": "Rotar Claves",
+                "created": "Creado hace 2d",
+                "revoked": "Revocado hace 2d",
+                "export": "Exportar Cumplimiento"
+            }
+        },
+        "founders": {
+            "title": "Liderazgo",
+            "subtitle": "Impulsados por la excelencia en ingeniería y la investigación.",
+            "list": [
+                {
+                    "name": "Mateo Cadena",
+                    "role": "Fundador — Ciberseguridad y Automatización",
+                    "desc": "Ingeniero Informático. Experto en asegurar infraestructuras digitales y automatizar flujos complejos.",
+                    "linkedin": "#",
+                    "github": "#"
+                },
+                {
+                    "name": "Miguel Llanten",
+                    "role": "Fundador — Desarrollo Web y Calidad de Software",
+                    "desc": "Ingeniero Informático. Enfocado en arquitectura de software robusta y estándares de calidad.",
+                    "linkedin": "#",
+                    "github": "#"
+                },
+                {
+                    "name": "Johan Alvarez",
+                    "role": "Fundador — Desarrollo Web y Diseño",
+                    "desc": "Ingeniero Informático. Uniendo la implementación técnica con el diseño centrado en el usuario.",
+                    "linkedin": "#",
+                    "github": "#"
+                },
+                {
+                    "name": "Andres Martinez",
+                    "role": "Fundador — Desarrollo Web e IA",
+                    "desc": "Ingeniero Informático. Especialista en la integración de Inteligencia Artificial en soluciones web modernas.",
+                    "linkedin": "#",
+                    "github": "#"
+                }
+            ]
+        },
+        "footer": {
+            "tagline": "Automatización segura e IA para la ingeniería moderna.",
+            "cols": {
+                "solutions": "Soluciones",
+                "company": "Compañía",
+                "legal": "Legal"
+            },
+            "links": {
+                "webDev": "Desarrollo Web",
+                "automation": "Automatización",
+                "cybersecurity": "Ciberseguridad",
+                "aiResearch": "Investigación IA",
+                "owners": "Fundadores",
+                "careers": "Carreras",
+                "blog": "Blog",
+                "contact": "Contacto",
+                "privacy": "Política de Privacidad",
+                "terms": "Términos de Servicio",
+                "compliance": "Cumplimiento"
+            },
+            "copyright": "© 2025 Chroxel. Todos los derechos reservados."
+        }
+    }
+}

@@ -1,0 +1,19 @@
+---
+import Hero3D from './Hero3D';
+
+const { title, subtitle, ctaPrimary, ctaSecondary } = Astro.props;
+---
+
+<section class="relative">
+  <Hero3D client:only="react" title={title} subtitle={subtitle} />
+  
+  <!-- CTAs below the 3D area -->
+  <div class="flex flex-col items-center justify-center gap-4 py-12 bg-white dark:bg-brand-charcoal transition-colors duration-300 sm:flex-row border-b border-gray-100 dark:border-white/5">
+      <a href="#contact" class="inline-flex h-14 items-center justify-center rounded-full bg-brand-accent px-10 text-base font-bold text-white shadow-lg shadow-brand-accent/25 transition-all hover:bg-brand-accent-hover hover:shadow-brand-accent/40 hover:-translate-y-1 focus:outline-none focus:ring-2 focus:ring-brand-accent focus:ring-offset-2 dark:focus:ring-offset-brand-charcoal">
+        {ctaPrimary || "Contact Us"}
+      </a>
+      <a href="#solutions" class="inline-flex h-14 items-center justify-center rounded-full border border-gray-200 bg-white px-10 text-base font-bold text-brand-text shadow-sm transition-all hover:border-gray-300 hover:bg-gray-50 hover:-translate-y-1 focus:outline-none focus:ring-2 focus:ring-gray-200 focus:ring-offset-2 dark:border-white/10 dark:bg-white/5 dark:text-white dark:hover:bg-white/10 dark:focus:ring-offset-brand-charcoal">
+        {ctaSecondary || "Explore Solutions"}
+      </a>
+  </div>
+</section>

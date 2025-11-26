@@ -1,0 +1,68 @@
+@import "tailwindcss";
+@variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Inter var", "Space Grotesk", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+
+  --color-brand-white: #FFFFFF;
+  --color-brand-black: #000000;
+  --color-brand-charcoal: #0F1115;
+  --color-brand-slate: #1C1E26;
+  --color-brand-surface: #F8F9FA;
+  --color-brand-accent: #0057FF;
+  --color-brand-accent-hover: #0046CC;
+  --color-brand-text: #0F1115;
+  --color-brand-muted: #5F6D7E;
+
+  --spacing-1: 4px;
+  --spacing-2: 8px;
+  --spacing-3: 12px;
+  --spacing-4: 16px;
+  --spacing-6: 24px;
+  --spacing-8: 32px;
+  --spacing-10: 40px;
+  --spacing-12: 48px;
+  --spacing-16: 64px;
+  --spacing-20: 80px;
+
+  --radius-xl: 12px;
+  --radius-2xl: 16px;
+}
+
+@layer base {
+  :root {
+    --color-bg: var(--color-brand-white);
+    --color-text: var(--color-brand-text);
+    --color-accent: var(--color-brand-accent);
+    --color-surface: var(--color-brand-surface);
+  }
+
+  .dark {
+    --color-bg: #0F1115;
+    --color-text: #FFFFFF;
+    --color-accent: #0057FF;
+    --color-surface: #1C1E26;
+  }
+
+  body {
+    @apply bg-[var(--color-bg)] text-[var(--color-text)] font-sans transition-colors duration-300;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-bold tracking-tight;
+  }
+
+  /* Miquido-style soft shadows */
+  .shadow-soft {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  }
+
+  .dark .shadow-soft {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  }
+}

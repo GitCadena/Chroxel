@@ -1,0 +1,75 @@
+---
+import microcopy from '../data/microcopy.json';
+
+const { lang = 'en' } = Astro.props;
+const content = microcopy[lang].footer;
+---
+
+<footer class="bg-white pt-24 pb-12 dark:bg-brand-black transition-colors duration-300 border-t border-gray-100 dark:border-white/5">
+  <div class="container mx-auto px-4 md:px-6">
+    <div class="grid gap-12 lg:grid-cols-4">
+      <!-- Brand -->
+      <div class="lg:col-span-1">
+        <a href={lang === 'es' ? '/es' : '/'} class="flex items-center gap-2 mb-6">
+          <div class="flex h-8 w-8 items-center justify-center rounded-lg bg-brand-accent text-white shadow-lg shadow-brand-accent/20">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <span class="text-xl font-bold tracking-tight text-brand-text dark:text-white">Chroxel</span>
+        </a>
+        <p class="text-brand-muted leading-relaxed mb-8">
+          {content.tagline}
+        </p>
+        <div class="flex gap-4">
+          <a href="#" class="text-brand-muted hover:text-brand-accent dark:hover:text-white transition-colors">
+            <span class="sr-only">GitHub</span>
+            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd" />
+            </svg>
+          </a>
+          <a href="#" class="text-brand-muted hover:text-brand-accent dark:hover:text-white transition-colors">
+            <span class="sr-only">LinkedIn</span>
+            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill-rule="evenodd" d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" clip-rule="evenodd" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Links -->
+      <div class="lg:col-span-3 grid gap-8 sm:grid-cols-3">
+        <div>
+          <h3 class="font-bold text-brand-text dark:text-white mb-6">{content.cols.solutions}</h3>
+          <ul class="space-y-4">
+            <li><a href="#" class="text-sm text-brand-muted hover:text-brand-accent dark:hover:text-white transition-colors">{content.links.webDev}</a></li>
+            <li><a href="#" class="text-sm text-brand-muted hover:text-brand-accent dark:hover:text-white transition-colors">{content.links.automation}</a></li>
+            <li><a href="#" class="text-sm text-brand-muted hover:text-brand-accent dark:hover:text-white transition-colors">{content.links.cybersecurity}</a></li>
+            <li><a href="#" class="text-sm text-brand-muted hover:text-brand-accent dark:hover:text-white transition-colors">{content.links.aiResearch}</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-bold text-brand-text dark:text-white mb-6">{content.cols.company}</h3>
+          <ul class="space-y-4">
+            <li><a href="#owners" class="text-sm text-brand-muted hover:text-brand-accent dark:hover:text-white transition-colors">{content.links.owners}</a></li>
+            <li><a href="#" class="text-sm text-brand-muted hover:text-brand-accent dark:hover:text-white transition-colors">{content.links.careers}</a></li>
+            <li><a href="#" class="text-sm text-brand-muted hover:text-brand-accent dark:hover:text-white transition-colors">{content.links.blog}</a></li>
+            <li><a href="#contact" class="text-sm text-brand-muted hover:text-brand-accent dark:hover:text-white transition-colors">{content.links.contact}</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-bold text-brand-text dark:text-white mb-6">{content.cols.legal}</h3>
+          <ul class="space-y-4">
+            <li><a href="#" class="text-sm text-brand-muted hover:text-brand-accent dark:hover:text-white transition-colors">{content.links.privacy}</a></li>
+            <li><a href="#" class="text-sm text-brand-muted hover:text-brand-accent dark:hover:text-white transition-colors">{content.links.terms}</a></li>
+            <li><a href="#" class="text-sm text-brand-muted hover:text-brand-accent dark:hover:text-white transition-colors">{content.links.compliance}</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-16 pt-8 border-t border-gray-100 dark:border-white/5 text-center">
+      <p class="text-sm text-brand-muted">
+        {content.copyright}
+      </p>
+    </div>
+  </div>
+</footer>

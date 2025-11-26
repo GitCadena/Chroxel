@@ -1,0 +1,73 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Nav from '../../components/Nav.astro';
+import Hero from '../../components/Hero.astro';
+import SecurityPanel from '../../components/SecurityPanel.astro';
+import Owners from '../../components/Owners.astro';
+import Footer from '../../components/Footer.astro';
+import microcopy from '../../data/microcopy.json';
+
+const lang = 'es';
+const content = microcopy[lang];
+---
+
+<Layout title="Chroxel — Automatización segura e IA">
+  <Nav lang="es" />
+  
+  <main>
+    <Hero 
+      title={content.hero.title}
+      subtitle={content.hero.subtitle}
+      ctaPrimary={content.hero.ctaPrimary}
+      ctaSecondary={content.hero.ctaSecondary}
+    />
+    
+    <!-- Trust Strip -->
+    <section class="border-y border-gray-100 bg-white py-12 dark:border-white/5 dark:bg-brand-charcoal">
+      <div class="container mx-auto px-4 md:px-6">
+        <p class="mb-6 text-center text-xs font-bold uppercase tracking-widest text-brand-muted">{content.trust.label}</p>
+        <div class="flex flex-wrap items-center justify-center gap-12 opacity-40 grayscale transition-all hover:opacity-100 hover:grayscale-0">
+          <!-- Placeholders for partners -->
+          <span class="text-2xl font-bold text-brand-text dark:text-white">ACME Corp</span>
+          <span class="text-2xl font-bold text-brand-text dark:text-white">Globex</span>
+          <span class="text-2xl font-bold text-brand-text dark:text-white">Soylent</span>
+          <span class="text-2xl font-bold text-brand-text dark:text-white">Initech</span>
+          <span class="text-2xl font-bold text-brand-text dark:text-white">Umbrella</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section id="solutions" class="py-32 bg-white dark:bg-brand-black transition-colors duration-300">
+      <div class="container mx-auto px-4 md:px-6">
+        <div class="mb-20 max-w-2xl">
+          <h2 class="text-4xl font-bold tracking-tight text-brand-text dark:text-white md:text-5xl mb-6">{content.solutions.title}</h2>
+          <p class="text-xl text-brand-muted leading-relaxed">{content.solutions.subtitle}</p>
+        </div>
+        
+        <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+          {content.solutions.items.map((item) => (
+            <div class="group relative rounded-2xl border border-gray-100 bg-white p-8 shadow-soft transition-all hover:-translate-y-2 hover:shadow-xl dark:border-white/5 dark:bg-brand-slate dark:shadow-none">
+              <div class="mb-6 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-brand-surface text-brand-accent dark:bg-white/5">
+                 <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+              </div>
+              <h3 class="mb-3 text-xl font-bold text-brand-text dark:text-white">{item.title}</h3>
+              <p class="mb-6 text-brand-muted leading-relaxed">{item.desc}</p>
+              <a href="#" class="inline-flex items-center text-sm font-bold text-brand-accent hover:text-brand-accent-hover">
+                {content.solutions.cta} 
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="ml-2 transition-transform group-hover:translate-x-1"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <SecurityPanel lang="es" />
+    
+    <Owners lang="es" />
+    
+  </main>
+
+  <Footer lang="es" />
+</Layout>
